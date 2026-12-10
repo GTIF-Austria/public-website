@@ -1,0 +1,1 @@
+const n=e=>{if(e===null||typeof e!="object")return e;if(typeof e.clone=="function")return e.clone();if(Array.isArray(e))return e.map(n);try{return structuredClone(e)}catch{const r={};for(const t of Object.keys(e))r[t]=n(e[t]);return r}};export{n as s};
