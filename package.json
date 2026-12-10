@@ -15,8 +15,5 @@
   "dependencies": {
     "@eodash/eodash": "https://pkg.pr.new/@eodash/eodash@4d7d2a1",
     "@eox/storytelling": "^1.14.0"
-  },
-  "overrides": {
-    "@eodash/stac": "https://pkg.pr.new/eodash/eodash/@eodash/stac@b421bc8"
   }
 }
