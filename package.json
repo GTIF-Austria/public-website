@@ -13,7 +13,8 @@
     "format": "npx prettier --write **/*.{js,css,vue}"
   },
   "dependencies": {
-    "@eodash/eodash": "https://pkg.pr.new/@eodash/eodash@4d7d2a1",
-    "@eox/storytelling": "^1.14.0"
+    "@eodash/eodash": "https://pkg.pr.new/@eodash/eodash@8644a87",
+    "@eox/chart": "https://pkg.pr.new/EOX-A/EOxElements/@eox/chart@785370c",
+    "@eox/storytelling": "^1.15.0"
   }
 }
